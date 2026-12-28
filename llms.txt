@@ -1,0 +1,22 @@
+# Chad O. Grant
+
+> Official personal website of author and independent macroeconomic commentator Chad O. Grant, with books, articles, videos and public research projects.
+
+## Author and writing
+
+- [Official website](https://cog-tech.github.io/chadogrant/): Introduction to Chad O. Grant and his work.
+- [About Chad O. Grant](https://cog-tech.github.io/chadogrant/about/): Biography and research interests.
+- [Articles](https://cog-tech.github.io/chadogrant/articles/): Public economic and geopolitical writing.
+- [Books](https://cog-tech.github.io/chadogrant/books/): Published book information and author links.
+
+## Research and creative projects
+
+- [Marathon Macro](https://cog-tech.github.io/chadogrant/marathon-macro/): Global macro research.
+- [S.C.O.P.E. Report](https://cog-tech.github.io/chadogrant/scope-report/): Public macroeconomic and geopolitical commentary.
+- [Dawn Archives](https://cog-tech.github.io/chadogrant/dawn-archives/): Science fiction and worldbuilding.
+- [Videos](https://cog-tech.github.io/chadogrant/videos/): Public video archive.
+
+## Official links
+
+- [Media and official links](https://cog-tech.github.io/chadogrant/media/): Public profiles and media references.
+- [Contact](https://cog-tech.github.io/chadogrant/contact/): Published contact information.
