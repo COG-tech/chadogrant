@@ -20,7 +20,8 @@ last_modified_at: 2026-04-30
     pressure.
   </p>
   <div class="button-row">
-    <a class="button button--primary" href="https://x.com/MarathonMacro" target="_blank" rel="noreferrer">Marathon Macro on X</a>
+    <a class="button button--primary" href="https://marathonmacro.com/" target="_blank" rel="noreferrer">Visit Marathon Macro</a>
+    <a class="button button--secondary" href="https://x.com/MarathonMacro" target="_blank" rel="noreferrer">Marathon Macro on X</a>
     <a class="button button--secondary" href="{{ '/articles/' | relative_url }}">Read articles</a>
     <a class="button button--secondary" href="{{ '/videos/' | relative_url }}">Watch videos</a>
   </div>
